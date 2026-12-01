@@ -143,7 +143,7 @@ img { max-width: 100%; }
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
 }
 .footer-inner p { max-width: 60ch; }
-.footer-links { display: flex; gap: 20px; list-style: none; padding: 0; }
+.footer-links { flex-wrap: wrap; display: flex; gap: 20px; list-style: none; padding: 0; }
 .footer-links li + li { margin-top: 0; }
 .footer-links a { color: var(--nav-text); }
 .footer-links a:hover { color: #fff; }
