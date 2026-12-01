@@ -11,7 +11,8 @@ disclaimer on every page. The iPhone app's About links to `help.html` and `priva
 
 ## Pages
 - `index.html` — hero (Talks tab screenshot), feature cards, **Download** (`#download`):
-  Android = `downloads/GrowingChristians_android_vN.apk` (version in the name, currently v14); iPhone = request a TestFlight invite by email.
+  Android = `downloads/GrowingChristians_android_vN.apk` (version in the name, currently v14); iPhone = App Store
+  (https://apps.apple.com/us/app/growing-christians-talks/id6840097954, live since 2026-11-30).
 - `help.html` — the full guide, sidebar sections. Keep in step with both apps' behavior.
 - `privacy.html` — no data collected; only network = growingchristians.org / media.growingchristians.org
   (audio stream/download + page lookup). Update if the apps add any network call or permission.
