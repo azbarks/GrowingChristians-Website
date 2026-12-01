@@ -11,7 +11,7 @@ disclaimer on every page. The iPhone app's About links to `help.html` and `priva
 
 ## Pages
 - `index.html` — hero (Talks tab screenshot), feature cards, **Download** (`#download`):
-  Android = `downloads/GrowingChristians.apk`; iPhone = request a TestFlight invite by email.
+  Android = `downloads/GrowingChristians_android_vN.apk` (version in the name, currently v13); iPhone = request a TestFlight invite by email.
 - `help.html` — the full guide, sidebar sections. Keep in step with both apps' behavior.
 - `privacy.html` — no data collected; only network = growingchristians.org / media.growingchristians.org
   (audio stream/download + page lookup). Update if the apps add any network call or permission.
@@ -19,8 +19,11 @@ disclaimer on every page. The iPhone app's About links to `help.html` and `priva
 - `images/` — icon/favicon/apple-touch-icon from the iOS AppIcon; `shot-*.png` iPhone simulator screenshots.
 
 ## Updating the Android download
-Copy the newest APK over `downloads/GrowingChristians.apk` (same name, so links don't change):
-`cp ../GrowingChristians-Android/dist/GrowingChristians-Android-1.0-vN.apk downloads/GrowingChristians.apk`
+The file name includes the version, so each update changes three things:
+1. `git mv` the old `downloads/GrowingChristians_android_vOLD.apk` to the new name, then copy the new one over it:
+   `cp ../GrowingChristians-Android/dist/GrowingChristians_android_vN.apk downloads/`
+2. the download button in `index.html`
+3. the file name in `help.html` (`#install-android`)
 It is debug-signed. Updates install over it only while signed with the same key (this Mac's
 `~/.android/debug.keystore`) — before a wide release, switch to a proper release key (and then
 everyone reinstalls once).
