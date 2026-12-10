@@ -11,7 +11,7 @@ disclaimer on every page. The iPhone app's About links to `help.html` and `priva
 
 ## Pages
 - `index.html` — hero (Talks tab screenshot), feature cards, **Download** (`#download`):
-  Android = `downloads/GrowingChristians_android_vN.apk` (version in the name, currently v17); iPhone = App Store
+  Android = `downloads/GrowingChristians.apk` (fixed name = permanent direct link; version shown on the button, currently 17); iPhone = App Store
   (https://apps.apple.com/us/app/growing-christians-talks/id6840097954, live since 2026-11-30).
 - `help.html` — the full guide, sidebar sections. Keep in step with both apps' behavior.
 - `privacy.html` — no data collected; only network = growingchristians.org / media.growingchristians.org
@@ -20,11 +20,10 @@ disclaimer on every page. The iPhone app's About links to `help.html` and `priva
 - `images/` — icon/favicon/apple-touch-icon from the iOS AppIcon; `shot-*.png` iPhone simulator screenshots.
 
 ## Updating the Android download
-The file name includes the version, so each update changes three things:
-1. `git mv` the old `downloads/GrowingChristians_android_vOLD.apk` to the new name, then copy the new one over it:
-   `cp ../GrowingChristians-Android/dist/GrowingChristians_android_vN.apk downloads/`
-2. the download button in `index.html`
-3. the file name in `help.html` (`#install-android`)
+The file name is fixed (since 2026-12-10) so the direct link
+https://azbarks.github.io/GrowingChristians-Website/downloads/GrowingChristians.apk never changes — don't rename it.
+Each update: `cp ../GrowingChristians-Android/dist/GrowingChristians_android_vN.apk downloads/GrowingChristians.apk`,
+then change the version number on the download button in `index.html` (and the "version N" notes for new features).
 It is debug-signed. Updates install over it only while signed with the same key (this Mac's
 `~/.android/debug.keystore`) — before a wide release, switch to a proper release key (and then
 everyone reinstalls once).
