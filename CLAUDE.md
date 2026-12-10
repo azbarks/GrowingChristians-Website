@@ -11,11 +11,11 @@ disclaimer on every page. The iPhone app's About links to `help.html` and `priva
 
 ## Pages
 - `index.html` — hero (Talks tab screenshot), feature cards, **Download** (`#download`):
-  Android = `downloads/GrowingChristians_android_vN.apk` (version in the name, currently v14); iPhone = App Store
+  Android = `downloads/GrowingChristians_android_vN.apk` (version in the name, currently v17); iPhone = App Store
   (https://apps.apple.com/us/app/growing-christians-talks/id6840097954, live since 2026-11-30).
 - `help.html` — the full guide, sidebar sections. Keep in step with both apps' behavior.
 - `privacy.html` — no data collected; only network = growingchristians.org / media.growingchristians.org
-  (audio stream/download + page lookup). Update if the apps add any network call or permission.
+  (audio stream/download + page lookup) + Reading's RSS feeds and post pictures (images.squarespace-cdn.com). Update if the apps add any network call or permission.
 - `style.css` — green palette from the app (`--accent #2E7D4A`, icon bg `#00382B`), Bitter + Source Sans 3, light + dark.
 - `images/` — icon/favicon/apple-touch-icon from the iOS AppIcon; `shot-*.png` iPhone simulator screenshots.
 
@@ -36,3 +36,6 @@ everyone reinstalls once).
   ⟲15 / 30⟳; downloads (talk row, book menu, Manage Downloads, auto-remove default ON, iPhone pauses
   downloads in background); Start Over keeps history; backup merges, works iPhone ⇄ Android;
   history only on the phone (Android auto-backup is off since versionCode 5).
+- Courses (Hermeneutics, Christian Decision Making; per-course Start Over; not in History/progress) and Reading
+  (Growing Daily + Devotions, live from the site's RSS; read marks not in backup) — Android v17 now, iPhone in the next
+  App Store update (index + help say so; drop those notes once the iPhone update is live).
