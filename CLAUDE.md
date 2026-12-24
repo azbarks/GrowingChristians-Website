@@ -1,7 +1,7 @@
 # Growing Christians Website — Claude Context
 
-Static download / help site for the Growing Christians apps (iPhone: `../GrowingChristians`,
-Android: `../GrowingChristians-Android`). Same pattern as `../bookit_website`: plain HTML + one
+Static download / help site for the Growing Christians apps (iPhone: `../GrowingChristians-iPhone`,
+Android: `../GrowingChristians-Android`). Same pattern as `../../../Misc/BookIt/BookIt-Website`: plain HTML + one
 shared `style.css`, no build step, no JavaScript. Intended for GitHub Pages as repo
 **GrowingChristians-Website** → https://azbarks.github.io/GrowingChristians-Website
 
