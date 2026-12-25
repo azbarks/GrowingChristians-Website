@@ -36,5 +36,5 @@ everyone reinstalls once).
   downloads in background); Start Over keeps history; backup merges, works iPhone ⇄ Android;
   history only on the phone (Android auto-backup is off since versionCode 5).
 - Courses (Hermeneutics, Christian Decision Making; per-course Start Over; not in History/progress) and Reading
-  (Growing Daily + Devotions, live from the site's RSS; read marks not in backup) — Android v17 now, iPhone in the next
+  (Growing Daily + Devotions, live from the site's RSS; read marks not in backup) — Android v17 on (v20: all ~300 devotions), iPhone in the next
   App Store update (index + help say so; drop those notes once the iPhone update is live).
